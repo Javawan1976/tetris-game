@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>排行版 - 俄罗斯方块</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>排行版</h1>
+            <p class="subtitle">俄罗斯方块高分榜</p>
+        </header>
+
+        <main>
+            <div class="back-button-section">
+                <a href="index.html" class="back-btn">← 返回游戏</a>
+            </div>
+
+            <div class="leaderboard-section full-width">
+                <div class="leaderboard-container">
+                    <div class="leaderboard-column">
+                        <h3>🟢 简单难度</h3>
+                        <table id="leaderboard-easy" class="leaderboard-table">
+                            <thead>
+                                <tr>
+                                    <th>排名</th>
+                                    <th>积分</th>
+                                    <th>等级</th>
+                                    <th>日期</th>
+                                </tr>
+                            </thead>
+                            <tbody></tbody>
+                        </table>
+                    </div>
+                    <div class="leaderboard-column">
+                        <h3>🟡 中等难度</h3>
+                        <table id="leaderboard-medium" class="leaderboard-table">
+                            <thead>
+                                <tr>
+                                    <th>排名</th>
+                                    <th>积分</th>
+                                    <th>等级</th>
+                                    <th>日期</th>
+                                </tr>
+                            </thead>
+                            <tbody></tbody>
+                        </table>
+                    </div>
+                    <div class="leaderboard-column">
+                        <h3>🔴 困难难度</h3>
+                        <table id="leaderboard-hard" class="leaderboard-table">
+                            <thead>
+                                <tr>
+                                    <th>排名</th>
+                                    <th>积分</th>
+                                    <th>等级</th>
+                                    <th>日期</th>
+                                </tr>
+                            </thead>
+                            <tbody></tbody>
+                        </table>
+                    </div>
+                    <div class="leaderboard-column">
+                        <h3>⭐ 专家难度</h3>
+                        <table id="leaderboard-expert" class="leaderboard-table">
+                            <thead>
+                                <tr>
+                                    <th>排名</th>
+                                    <th>积分</th>
+                                    <th>等级</th>
+                                    <th>日期</th>
+                                </tr>
+                            </thead>
+                            <tbody></tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <div class="leaderboard-actions">
+                    <button id="clearLeaderboard" class="clear-btn">清除所有排行版</button>
+                    <button id="downloadLeaderboard" class="download-btn">下载排行版数据</button>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>© 2026 俄罗斯方块游戏 | 排行版管理</p>
+        </footer>
+    </div>
+
+    <script src="leaderboard.js"></script>
+</body>
+</html>
